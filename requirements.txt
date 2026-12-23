@@ -1,0 +1,4 @@
+requests
+kafka-python
+snowflake-connector-python
+python-dotenv

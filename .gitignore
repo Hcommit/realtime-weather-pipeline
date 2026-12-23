@@ -1,0 +1,5 @@
+.env
+rsa_key.p8
+*.p8
+venv/
+__pycache__/
